@@ -1,224 +1,250 @@
-```{=html}
+
+<div align="center">
+  <img src="https://github.com/amoltdhage/amoltdhage/blob/main/github-header-image.png" alt="GitHub Header" width="100%" />
+</div>
+
+<h1 align="center">Hi 👋, I'm Amol Dhage</h1>
+
+<h3 align="center">iOS Developer | Swift | SwiftUI | Objective-C | React Native | Flutter</h3>
+
 <p align="center">
-```
-`<img src="https://github.com/amoltdhage/amoltdhage/blob/main/github-header-image.png" alt="Amol Dhage – iOS Developer" width="100%" />`{=html}
-```{=html}
+  <a href="https://www.linkedin.com/in/amoltdhage/" target="_blank">LinkedIn</a> •
+  <a href="https://github.com/amoltdhage" target="_blank">GitHub</a> •
+  <a href="https://twitter.com/amoltdhage" target="_blank">Twitter</a>
 </p>
-```
-```{=html}
-<h1 align="center">
-```
-Hi, I'm Amol Dhage 👋
-```{=html}
-</h1>
-```
-```{=html}
-<p align="center">
-```
-`<strong>`{=html}iOS Developer \| Swift \| SwiftUI \| Objective-C \|
-React Native`</strong>`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<a href="https://www.linkedin.com/in/amoltdhage/">`{=html}LinkedIn`</a>`{=html}
-· `<a href="https://github.com/amoltdhage">`{=html}GitHub`</a>`{=html}
-```{=html}
-</p>
-```
-## About Me
 
-iOS Developer with **6+ years of experience** building native iOS
-applications using **Swift, Objective-C, and SwiftUI**, along with **1+
-year of experience in React Native** for cross-platform development. I
-also have experience maintaining and updating Flutter applications.
+---
 
-I enjoy building scalable, secure, and user-focused mobile applications,
-including VPN, productivity, streaming, document-scanning, and
-payment-integrated solutions. My experience covers MVC/MVVM
-architecture, REST API integration, secure coding, debugging,
-third-party integrations, and the mobile application lifecycle through
-App Store deployment.
+## 👨‍💻 About Me
 
--   📱 Native iOS development with Swift, SwiftUI, Objective-C, and
-    UIKit.
--   🔐 Secure mobile development, Keychain Services, and WireGuard/VPN
-    integrations.
--   🔗 REST API and third-party service integrations.
--   💳 In-App Purchases and payment integrations.
--   🌐 Cross-platform development with React Native and Flutter
-    maintenance.
+I'm an **iOS Developer with 6+ years of experience** building and maintaining mobile applications using Swift, SwiftUI, and Objective-C.
 
-## Technical Skills
+I have experience developing secure, scalable, and user-friendly applications across different domains, including VPN, productivity, document scanning, payments, location tracking, and enterprise solutions.
 
-**Languages & Frameworks** - Swift, Objective-C, SwiftUI, React Native,
-Flutter - Cocoa Touch, CocoaPods, Combine - Vision, VisionKit, REST
-APIs - MVC, MVVM
+- 📱 6+ years of native iOS development experience.
+- ⚡ Experience with Swift, SwiftUI, UIKit, and Objective-C.
+- 🔄 1+ year of React Native development experience.
+- 🛠️ Experience maintaining and updating Flutter applications.
+- 🔐 Experience with VPN development, WireGuard, and secure data handling.
+- 💳 Experience integrating In-App Purchases and payment gateways.
+- 🏗️ Familiar with MVC, MVVM, REST APIs, and mobile application architecture.
+- 🚀 Experience with App Store deployment, TestFlight, and application maintenance.
 
-**iOS Development** - UIKit, Core Data, StoreKit, Keychain Services -
-App lifecycle, notifications, calendar integration - App Store Connect,
-certificates and provisioning profiles - TestFlight, Transporter,
-Crashlytics, Diawi
+---
 
-**Databases & Cloud** - Firebase, Firestore, Core Data, SQLite - Google
-Cloud
+## 🛠️ Technical Skills
 
-**Payments & Security** - In-App Purchases (IAP), Razorpay, Stripe -
-WireGuard / VPN encryption - Keychain Services and secure data handling
+### Programming Languages
+- Swift
+- Objective-C
+- JavaScript
+- HTML
 
-**Tools & Platforms** - Xcode, Visual Studio Code, Visual Studio,
-Figma - Postman, ClickUp, Slack, Microsoft Teams - Git, GitHub, GitLab,
-Bitbucket
+### iOS Development
+- SwiftUI
+- UIKit
+- Cocoa Touch
+- Combine
+- Vision
+- VisionKit
+- StoreKit
+- Core Data
+- Keychain Services
+- SQLite
+- CocoaPods
 
-## Featured Projects
+### Cross-Platform Development
+- React Native
+- Flutter
 
-### QVPN --- Secure VPN Application
+### Architecture & Integration
+- MVC
+- MVVM
+- REST API Integration
+- Third-Party API Integration
+- Firebase
+- Firestore
+- Google Cloud
+- Socket Communication
 
-**SwiftUI · WireGuard · Network Extension · In-App Purchases**
+### Security & Payments
+- WireGuard
+- VPN Development
+- Encryption & Data Privacy
+- In-App Purchases
+- Razorpay
+- Stripe
 
--   Worked on a WireGuard-based iOS VPN application with encrypted,
-    low-latency tunnels across 30+ servers in 14 countries.
--   Implemented features including Kill Switch, Auto-Connect on
-    untrusted Wi-Fi, built-in Speed Test, and Favorites/Recent server
-    management.
--   Integrated Email, Apple, and Telegram sign-in, with Premium and Pro
-    subscription tiers using in-app purchases.
--   Implemented an in-app data-consent flow and minimized retained
-    connection metadata in line with App Store privacy requirements.
+### Tools & Platforms
+- Xcode
+- Git
+- GitHub
+- GitLab
+- Bitbucket
+- Postman
+- Firebase Crashlytics
+- TestFlight
+- App Store Connect
+- Transporter
+- Diawi
+- Figma
+- ClickUp
+- Slack
 
-### Yoodoo --- ADHD Daily Planner
+---
 
-**Swift · Core Data · StoreKit**
+## 🚀 Featured Projects
 
--   Developed user interfaces for a habit and productivity application.
--   Integrated Core Data for local persistence and StoreKit for in-app
-    subscriptions.
--   Worked on task and habit tracking, advanced notifications, calendar
-    synchronization, and productivity features.
+### 1. QVPN – Secure VPN Application
+**Technologies:** Swift, SwiftUI, WireGuard, Network Extension, StoreKit
 
-[View on the App
-Store](https://apps.apple.com/in/app/yoodoo-adhd-daily-planner/id16443200946)
+- Developed and maintained an iOS VPN application using SwiftUI.
+- Integrated WireGuard VPN connectivity.
+- Worked on server selection, favorites, and recent servers.
+- Implemented Kill Switch and Auto-Connect functionality.
+- Integrated Email, Apple, and Telegram sign-in.
+- Worked on Premium and Pro In-App Purchase functionality.
 
-### Cloud Racing --- Race Tracker
+### 2. Yoodoo – Daily Planner & Productivity App
+**Technologies:** Swift, SwiftUI, Core Data, StoreKit
 
-**React Native · React Native Maps · Geolocation**
+- Developed productivity and habit-tracking features.
+- Worked on task management and daily planning.
+- Integrated local data persistence using Core Data.
+- Implemented reminders, notifications, and calendar-related functionality.
 
--   Cross-platform race-tracking application for land, air, and water
-    activities.
--   Worked on real-time race timing, waypoint scoring, compass
-    animation, geolocation, and custom direction logic.
--   Supports race workflows designed to operate offline after race data
-    is loaded.
+[View on App Store](https://apps.apple.com/in/app/yoodoo-adhd-daily-planner/id16443200946)
 
-[View on the App
-Store](https://apps.apple.com/in/app/cloudracing/id6477375906)
+### 3. Cloud Racing – Real-Time Racing Application
+**Technologies:** React Native, JavaScript, Maps, BLE, Geolocation
 
-### iStaffRota --- Staff Scheduling
+- Worked on real-time location and race tracking.
+- Implemented waypoint-based scoring and direction-related logic.
+- Worked with GPS data and compass-related functionality.
+- Contributed to the mobile application experience.
 
-**Objective-C · Calendar Integration · Sockets**
+[View on App Store](https://apps.apple.com/in/app/cloudracing/id6477375906)
 
--   Shift scheduling and staff management application.
--   Worked on shift assignment, calendar synchronization, speech-to-text
-    notes, and real-time chat using sockets.
--   Improved usability through customer feedback and iterative product
-    improvements.
+### 4. iStaffRota – Staff Scheduling Application
+**Technologies:** Objective-C, UIKit, REST APIs
 
-[View on the App
-Store](https://apps.apple.com/gb/app/istaffrota/id1458077644)
+- Worked on staff scheduling and shift management.
+- Contributed to client and agency management workflows.
+- Worked on calendar, chat, and application usability improvements.
 
-### MAXPLAY --- Video & Live TV Streaming
+[View on App Store](https://apps.apple.com/gb/app/istaffrota/id1458077644)
 
-**Swift · AVFoundation · Video Streaming SDK**
+### 5. MAXPLAY
+**Technologies:** iOS, Swift
 
--   Subscription-based video and live TV streaming application for the
-    MENA region.
--   Worked with Swift, AVFoundation, and a custom video-streaming SDK.
--   Application features include Arabic/English UI, adaptive bitrate
-    streaming, offline playback, secure payments, and Chromecast/Smart
-    TV support.
+[View on App Store](https://apps.apple.com/us/app/maxplay-app/id1587865804)
 
-[View on the App
-Store](https://apps.apple.com/us/app/maxplay-app/id1587865804)
+### 6. Document Scanner Application
+**Technologies:** Swift, UIKit, Vision, VisionKit
 
-### Document Scanner Application
+- Worked on document scanning functionality and UI.
+- Implemented document filters and PDF-related features.
+- Contributed to authentication and document protection workflows.
 
-**Swift · PDFKit · Core Image**
+---
 
--   Worked on document-scanning workflows, image filters, OTP
-    authentication, and social login.
--   The project included PDF-related functionality and document
-    protection features.
+## 📱 Other Applications & Projects
 
-## Additional Published & Client Applications
+The following is a selection of additional applications I have worked on during my iOS development career.
 
-The following applications are included in my broader iOS project
-experience. Technologies are listed at the language level where detailed
-implementation information is not included here.
+| Project / Application | Technology |
+|---|---|
+| Goudhaara | iOS |
+| Srima App | Swift |
+| Zydus Frontline | Swift |
+| HAPPiFEET – Sand Springs Park | Objective-C |
+| Benjamin's Path | Objective-C |
+| mSwagatam | Objective-C |
+| VMS iPad | Objective-C |
+| ESS | Objective-C |
+| Emcure | Objective-C |
+| HAPPiFEET – Kzoo Parks | Objective-C |
+| HAPPiFEET – Montrose Recreation | Objective-C |
+| HAPPiFEET – Roanoke Park | Objective-C |
+| HAPPiFEET – Idaho Falls | Objective-C |
 
-  Application / Project              iOS Language
-  ---------------------------------- ---------------------------------------------
-  Goudhaara                          Swift -- confirm exact project contribution
-  Srima App                          Swift
-  Zydus Frontline                    Swift
-  HAPPiFEET -- Sand Springs Park     Objective-C
-  Benjamin's Path                    Objective-C
-  mSwagatam                          Objective-C
-  VMS iPad                           Objective-C
-  ESS                                Objective-C
-  Emcure                             Objective-C
-  HAPPiFEET -- Kzoo Parks            Objective-C
-  HAPPiFEET -- Montrose Recreation   Objective-C
-  HAPPiFEET -- Roanoke Park          Objective-C
-  HAPPiFEET -- Idaho Falls           Objective-C
+**Additional App Store links:**
 
-**Goudhaara:** [View on the App
-Store](https://apps.apple.com/in/app/goudhaara/id6608968298)
+- [Goudhaara](https://apps.apple.com/in/app/goudhaara/id6608968298?l=hi&platform=ipad)
+- [Montana Rec – Montrose Recreation](https://apps.apple.com/in/app/montana-rec/id1165922786?l=ml&platform=watch)
 
-**Montrose Recreation:** [View on the App
-Store](https://apps.apple.com/in/app/montana-rec/id1165922786)
-
-```{=html}
 <!--
-### Queueing App
-Swift
-
-Uncomment this section when you are ready to publish the project details.
+Future Project:
+| Queueing App | Swift |
 -->
-```
-## Professional Experience
 
--   **Block Stack Pvt. Ltd.** --- iOS Developer \| Jan 2026 -- Sep 2026
--   **SVAAPTA IT-Ally Solutions Pvt. Ltd.** (formerly Top-Notch IT
-    Consultant) --- iOS and React Native Developer \| Oct 2023 -- Jan
-    2026
--   **Pardy Panda Studios Pvt. Ltd.** --- iOS Developer \| Nov 2021 --
-    Sep 2023
--   **Image Online Pvt. Ltd.** --- iOS Developer \| Aug 2020 -- Oct 2021
--   **Incrust Software Pvt. Ltd.** --- iOS Developer \| Aug 2019 -- Jun
-    2020
--   **Helix Tech Pvt. Ltd.** --- iOS Developer \| Feb 2019 -- Jul 2019
+---
 
-## Achievement
+## 💼 Professional Experience
 
-Received formal recognition for upgrading client applications,
-contributing to a **60% improvement in reliability and rendering
-speed**.
+### Block Stack Pvt. Ltd.
+**iOS Developer | January 2026 – September 2026**
 
-## Connect With Me
+- Worked on QVPN, a secure VPN application.
+- Developed and maintained iOS features using Swift and SwiftUI.
+- Integrated WireGuard, Network Extension, and StoreKit.
+- Worked on authentication, subscription, and privacy-related functionality.
 
--   [LinkedIn](https://www.linkedin.com/in/amoltdhage/)
--   [GitHub](https://github.com/amoltdhage)
--   [Twitter](https://twitter.com/amoltdhage)
+### SVAAPTA IT-Ally Solutions Pvt. Ltd. (Formerly Top-Notch IT Consultant)
+**iOS & React Native Developer | October 2023 – January 2026**
 
-------------------------------------------------------------------------
+- Worked on iOS and React Native applications.
+- Contributed to Cloud Racing and iStaffRota.
+- Worked on location tracking, maps, waypoints, and application improvements.
 
-```{=html}
-<p align="center">
-```
-`<em>`{=html}Let's connect and build useful mobile experiences together!
-🚀`</em>`{=html}
-```{=html}
+### Pardy Panda Studios Pvt. Ltd.
+**iOS Developer | November 2021 – September 2023**
+
+- Worked on Yoodoo productivity application.
+- Developed features using Swift, SwiftUI, Core Data, and StoreKit.
+
+### Image Online Pvt. Ltd.
+**iOS Developer | August 2020 – October 2021**
+
+- Worked on document scanning applications.
+- Contributed to authentication, PDF protection, and document processing features.
+
+### Incrust Software Pvt. Ltd.
+**iOS Developer | August 2019 – June 2020**
+
+- Worked on Montrose Recreation application using Objective-C.
+- Contributed to application maintenance and feature development.
+
+### Helix Tech Pvt. Ltd.
+**iOS Developer | February 2019 – July 2019**
+
+- Worked on Emcure application using Objective-C.
+- Developed and maintained application features.
+
+---
+
+## 🏆 Achievement
+
+- Received recognition for upgrading client applications, contributing to a **60% improvement in reliability and rendering speed**.
+
+---
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/amoltdhage/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/amoltdhage" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+  <a href="https://twitter.com/amoltdhage" target="_blank">
+    <img src="https://img.shields.io/badge/Twitter-Follow-blue?style=for-the-badge&logo=twitter" alt="Twitter" />
+  </a>
 </p>
-```
+
+---
+
+<p align="center">
+  ⭐ Thanks for visiting my GitHub profile!
+</p>
