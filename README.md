@@ -1,127 +1,224 @@
+```{=html}
 <p align="center">
-<!--   <img src="https://github.com/amoltdhage/amoltdhage/blob/main/github-header-image.png" alt="Header" style="width: 800px; height: 300px;" /> -->
+```
+`<img src="https://github.com/amoltdhage/amoltdhage/blob/main/github-header-image.png" alt="Amol Dhage – iOS Developer" width="100%" />`{=html}
+```{=html}
 </p>
-
+```
+```{=html}
+<h1 align="center">
+```
+Hi, I'm Amol Dhage 👋
+```{=html}
+</h1>
+```
+```{=html}
+<p align="center">
+```
+`<strong>`{=html}iOS Developer \| Swift \| SwiftUI \| Objective-C \|
+React Native`</strong>`{=html}
+```{=html}
+</p>
+```
+```{=html}
+<p align="center">
+```
+`<a href="https://www.linkedin.com/in/amoltdhage/">`{=html}LinkedIn`</a>`{=html}
+· `<a href="https://github.com/amoltdhage">`{=html}GitHub`</a>`{=html}
+```{=html}
+</p>
+```
 ## About Me
-I am an iOS and React Native Developer at SVAAPTA IT-ALLY SOLUTIONS PVT.LTD, where I bring ideas to life through elegant and efficient code.
 
-## 🌱 Currently Learning
+iOS Developer with **6+ years of experience** building native iOS
+applications using **Swift, Objective-C, and SwiftUI**, along with **1+
+year of experience in React Native** for cross-platform development. I
+also have experience maintaining and updating Flutter applications.
 
-- I'm currently diving into the world of Flutter to broaden my skill set and explore cross-platform development.
+I enjoy building scalable, secure, and user-focused mobile applications,
+including VPN, productivity, streaming, document-scanning, and
+payment-integrated solutions. My experience covers MVC/MVVM
+architecture, REST API integration, secure coding, debugging,
+third-party integrations, and the mobile application lifecycle through
+App Store deployment.
 
-## Expertise
+-   📱 Native iOS development with Swift, SwiftUI, Objective-C, and
+    UIKit.
+-   🔐 Secure mobile development, Keychain Services, and WireGuard/VPN
+    integrations.
+-   🔗 REST API and third-party service integrations.
+-   💳 In-App Purchases and payment integrations.
+-   🌐 Cross-platform development with React Native and Flutter
+    maintenance.
 
-• Swift  • Objective-C  • UIKit  • Core Data  • REST APIs • React Native (Maps, Navigation, Permissions, Custom Components)
-• Flutter (UI Widgets, State Management, Cross-Platform Development)  • Git   • Xcode   • Visual Studio Code  • YouTube   
-• Content Creator
+## Technical Skills
 
-## 💻 Technologies & Tools
+**Languages & Frameworks** - Swift, Objective-C, SwiftUI, React Native,
+Flutter - Cocoa Touch, CocoaPods, Combine - Vision, VisionKit, REST
+APIs - MVC, MVVM
 
-![iOS](https://img.shields.io/badge/iOS-000?style=flat&logo=ios&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-007ACC?style=flat&logo=xcode&logoColor=white)
-![Objective-C](https://img.shields.io/badge/Objective-C-FA7343?style=flat&logo=objective-c&logoColor=white)
-![React Native](https://img.shields.io/badge/React%20Native-29ABCA?style=flat&logo=react-native&logoColor=white)
-![Git](https://img.shields.io/badge/Git-EC4D33?style=flat&logo=git&logoColor=white)
-![CocoaPods](https://img.shields.io/badge/CocoaPods-5FBC66?style=flat&logo=cocoapods&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E51?style=flat&logo=figma&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
-![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-2C29A2?style=flat&logo=github&logoColor=white)
-![GitLab](https://img.shields.io/badge/GitLab-E95959?style=flat&logo=gitlab&logoColor=white)
-![Microsoft Power Apps](https://img.shields.io/badge/Microsoft%20Power%20Apps-1f60d8?style=flat&logo=microsoft-power-apps&logoColor=white)
-![Teamwork](https://img.shields.io/badge/Teamwork-5FD055?style=flat&logo=teamwork&logoColor=white)
-![Communication](https://img.shields.io/badge/Communication-DF0030?style=flat&logo=communication&logoColor=white)
-![Problem-solving](https://img.shields.io/badge/Problem-solving-99CCFF?style=flat&logo=problem-solving&logoColor=white)
+**iOS Development** - UIKit, Core Data, StoreKit, Keychain Services -
+App lifecycle, notifications, calendar integration - App Store Connect,
+certificates and provisioning profiles - TestFlight, Transporter,
+Crashlytics, Diawi
 
+**Databases & Cloud** - Firebase, Firestore, Core Data, SQLite - Google
+Cloud
 
-## 📱 Projects & Published Apps
+**Payments & Security** - In-App Purchases (IAP), Razorpay, Stripe -
+WireGuard / VPN encryption - Keychain Services and secure data handling
 
-### [Yoodoo](https://apps.apple.com/in/app/yoodoo-adhd-daily-planner/id16443200946)
-> **Habit and productivity tracker**  
-> Created using **Core Data** and **StoreKit** for in-app purchases.  
-> Features: calendar sync, personalized reminders, and clean UI/UX.
+**Tools & Platforms** - Xcode, Visual Studio Code, Visual Studio,
+Figma - Postman, ClickUp, Slack, Microsoft Teams - Git, GitHub, GitLab,
+Bitbucket
 
----
+## Featured Projects
 
-### [MAXPLAY](https://apps.apple.com/us/app/maxplay-app/id1587865804)
-> **Subscription Video & Live TV Streaming App for the MENA Region**  
-> Developed using **Swift**, **AVFoundation**, and a custom Video Streaming SDK.  
-> Features: multi-language UI (Arabic/English), adaptive bitrate streaming, offline playback, secure payments, and support for Chromecast & Smart TVs.
+### QVPN --- Secure VPN Application
 
----
+**SwiftUI · WireGuard · Network Extension · In-App Purchases**
 
-### [Cloud Racing - Race Tracker App - React Native](https://apps.apple.com/in/app/cloudracing/id6477375906)
-> **Real-time race progress tracker with map and direction features**  
-Race timing & scoring across land, air, and water
-Cloud Racing is a unique cross-platform app that enables automated race timing along a predefined route. It calculates elapsed time, applies penalties for missed waypoints, and provides accurate scoring — all without requiring marshals, telemetry hardware, or internet/cellular coverage during the race.
-Built in React Native using react-native-maps, geolocation, and custom compass and waypoint systems.
+-   Worked on a WireGuard-based iOS VPN application with encrypted,
+    low-latency tunnels across 30+ servers in 14 countries.
+-   Implemented features including Kill Switch, Auto-Connect on
+    untrusted Wi-Fi, built-in Speed Test, and Favorites/Recent server
+    management.
+-   Integrated Email, Apple, and Telegram sign-in, with Premium and Pro
+    subscription tiers using in-app purchases.
+-   Implemented an in-app data-consent flow and minimized retained
+    connection metadata in line with App Store privacy requirements.
 
-⚙️ Features:
-   * Race creation with custom criteria and route definitions
-   * Automatic scoring with time penalties
-   * Works offline once race is loaded
-   * Supports any racing discipline — sky, water, or land
- > Developed in **React Native** using **react-native-maps**, **compass animation**, and **geolocation APIs**.
+### Yoodoo --- ADHD Daily Planner
 
----
+**Swift · Core Data · StoreKit**
 
-### [iStaffRota](https://apps.apple.com/gb/app/istaffrota/id1458077644)
-> **Shift scheduling and staff management system**  
-> Developed shift assignment, calendar sync, speech-to-text notes, and real-time chat using sockets
-> Continuously improved based on client feedback to support agency-level staff and customer management
-> Features: Calendar sync, real-time shift management
+-   Developed user interfaces for a habit and productivity application.
+-   Integrated Core Data for local persistence and StoreKit for in-app
+    subscriptions.
+-   Worked on task and habit tracking, advanced notifications, calendar
+    synchronization, and productivity features.
 
----
+[View on the App
+Store](https://apps.apple.com/in/app/yoodoo-adhd-daily-planner/id16443200946)
 
-<!--### [Montrose Recreation App](https://apps.apple.com/us/app/montrose-recreation-app/id1472673781)
-> **Recreation center and park info app**  
-> Developed in **Objective-C** with offline support.  
-> Features: push notifications, schedule viewing, and issue reporting. -->
+### Cloud Racing --- Race Tracker
 
----
+**React Native · React Native Maps · Geolocation**
 
-### [Document Scanner App](https://apps.apple.com/app/id0000000000) <!-- Replace with actual app ID if live -->
-> **OCR-based PDF scanning tool**  
-> Built using **PDFKit** and **Core Image**.  
-> Features: filters, OTP login, and social authentication support.
+-   Cross-platform race-tracking application for land, air, and water
+    activities.
+-   Worked on real-time race timing, waypoint scoring, compass
+    animation, geolocation, and custom direction logic.
+-   Supports race workflows designed to operate offline after race data
+    is loaded.
 
----
+[View on the App
+Store](https://apps.apple.com/in/app/cloudracing/id6477375906)
 
+### iStaffRota --- Staff Scheduling
 
-<!-- ## Developer GIF -->
-<!-- ![Developer GIF](https://i.imgur.com/YOUR_DEVELOPER_GIF.gif) -->
+**Objective-C · Calendar Integration · Sockets**
 
-<!-- ## 📈 GitHub Stats -->
+-   Shift scheduling and staff management application.
+-   Worked on shift assignment, calendar synchronization, speech-to-text
+    notes, and real-time chat using sockets.
+-   Improved usability through customer feedback and iterative product
+    improvements.
 
-<!-- ![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&hide_title=true&count_private=true&hide=prs&theme=radical) -->
+[View on the App
+Store](https://apps.apple.com/gb/app/istaffrota/id1458077644)
 
-## 🎯 Goals for the Future
+### MAXPLAY --- Video & Live TV Streaming
 
-- Contribute to open-source projects that make a difference.
-- Master React Native for powerful cross-platform development.
-- Stay ahead in the dynamic world of iOS and mobile development.
+**Swift · AVFoundation · Video Streaming SDK**
 
-## 🌐 Connect with Me
+-   Subscription-based video and live TV streaming application for the
+    MENA region.
+-   Worked with Swift, AVFoundation, and a custom video-streaming SDK.
+-   Application features include Arabic/English UI, adaptive bitrate
+    streaming, offline playback, secure payments, and Chromecast/Smart
+    TV support.
 
-- [LinkedIn](https://www.linkedin.com/in/amoltdhage/)
-- [Twitter](https://twitter.com/amoltdhage)
-<!--- [Website/Portfolio](https://www.yourportfolio.com) -->
+[View on the App
+Store](https://apps.apple.com/us/app/maxplay-app/id1587865804)
 
-## ☕ Fun Fact
+### Document Scanner Application
 
-I code better with a cup of coffee in hand! ☕️
+**Swift · PDFKit · Core Image**
 
+-   Worked on document-scanning workflows, image filters, OTP
+    authentication, and social login.
+-   The project included PDF-related functionality and document
+    protection features.
+
+## Additional Published & Client Applications
+
+The following applications are included in my broader iOS project
+experience. Technologies are listed at the language level where detailed
+implementation information is not included here.
+
+  Application / Project              iOS Language
+  ---------------------------------- ---------------------------------------------
+  Goudhaara                          Swift -- confirm exact project contribution
+  Srima App                          Swift
+  Zydus Frontline                    Swift
+  HAPPiFEET -- Sand Springs Park     Objective-C
+  Benjamin's Path                    Objective-C
+  mSwagatam                          Objective-C
+  VMS iPad                           Objective-C
+  ESS                                Objective-C
+  Emcure                             Objective-C
+  HAPPiFEET -- Kzoo Parks            Objective-C
+  HAPPiFEET -- Montrose Recreation   Objective-C
+  HAPPiFEET -- Roanoke Park          Objective-C
+  HAPPiFEET -- Idaho Falls           Objective-C
+
+**Goudhaara:** [View on the App
+Store](https://apps.apple.com/in/app/goudhaara/id6608968298)
+
+**Montrose Recreation:** [View on the App
+Store](https://apps.apple.com/in/app/montana-rec/id1165922786)
+
+```{=html}
+<!--
+### Queueing App
+Swift
+
+Uncomment this section when you are ready to publish the project details.
+-->
+```
+## Professional Experience
+
+-   **Block Stack Pvt. Ltd.** --- iOS Developer \| Jan 2026 -- Sep 2026
+-   **SVAAPTA IT-Ally Solutions Pvt. Ltd.** (formerly Top-Notch IT
+    Consultant) --- iOS and React Native Developer \| Oct 2023 -- Jan
+    2026
+-   **Pardy Panda Studios Pvt. Ltd.** --- iOS Developer \| Nov 2021 --
+    Sep 2023
+-   **Image Online Pvt. Ltd.** --- iOS Developer \| Aug 2020 -- Oct 2021
+-   **Incrust Software Pvt. Ltd.** --- iOS Developer \| Aug 2019 -- Jun
+    2020
+-   **Helix Tech Pvt. Ltd.** --- iOS Developer \| Feb 2019 -- Jul 2019
+
+## Achievement
+
+Received formal recognition for upgrading client applications,
+contributing to a **60% improvement in reliability and rendering
+speed**.
+
+## Connect With Me
+
+-   [LinkedIn](https://www.linkedin.com/in/amoltdhage/)
+-   [GitHub](https://github.com/amoltdhage)
+-   [Twitter](https://twitter.com/amoltdhage)
+
+------------------------------------------------------------------------
+
+```{=html}
 <p align="center">
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Developer GIF" />
+```
+`<em>`{=html}Let's connect and build useful mobile experiences together!
+🚀`</em>`{=html}
+```{=html}
 </p>
-
-
-Let's connect and build amazing things together! 🚀
-
-
-
-
-
-
-
+```
