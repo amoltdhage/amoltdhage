@@ -276,9 +276,9 @@ Add project description and screenshots here when ready to publish.
 
 ## 📈 GitHub Statistics
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=amoltdhage&show_icons=true&hide_title=true&count_private=true&theme=default" alt="GitHub Stats" />
-</p>
+</p> -->
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=amoltdhage&layout=compact&theme=default" alt="Top Languages" />
